@@ -26,7 +26,7 @@
 **Recommended Skills**: `high-end-visual-design`, `ui-animation`, `design-spells`, `ux-copy`, `ux-feedback`, `react-best-practices`
 
 ### Phase 3: Core Operations Modules (Daybook, Sales & Invoices, Service Orders)
-**Status**: ⬜ Not Started
+**Status**: ✅ Complete
 **Objective**: Implement the daily operational heart of the ERP — **Daybook** journal, **Sales & Invoices** (full CRUD, dynamic configurable tax/discounts, clean printable invoice/receipt preview), and **Service Orders** (generic status pipeline, parts/labor costing, IndexedDB photo attachments, printable order slip).
 **Requirements**: REQ-07, REQ-08, REQ-09
 **Recommended Skills**: `ui-pattern`, `ui-component`, `react-patterns`, `ux-feedback`, `ui-animation`

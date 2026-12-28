@@ -1,18 +1,18 @@
 import { useEffect } from 'react';
 import { AppShell } from '@/components/layout/AppShell';
 import { GatewayHome } from '@/components/modules/gateway/GatewayHome';
+import { DaybookPage } from '@/components/modules/daybook/DaybookPage';
+import { SalesPage } from '@/components/modules/sales/SalesPage';
+import { ServiceOrdersPage } from '@/components/modules/serviceOrders/ServiceOrdersPage';
 import { ModulePlaceholder } from '@/components/modules/shared/ModulePlaceholder';
 import { useErpStore } from '@/store';
 
 export default function App() {
   const hydrate = useErpStore((s) => s.hydrate);
   const activeTab = useErpStore((s) => s.activeTab);
-  const salesCount = useErpStore((s) => s.sales.length);
-  const ordersCount = useErpStore((s) => s.serviceOrders.length);
   const productsCount = useErpStore((s) => s.products.length);
   const accountsCount = useErpStore((s) => s.accounts.length);
   const inquiriesCount = useErpStore((s) => s.inquiries.length);
-  const daybookCount = useErpStore((s) => s.daybook.length);
   const logsCount = useErpStore((s) => s.activityLogs.length);
   const binCount = useErpStore((s) => s.recycleBin.length);
 
@@ -32,35 +32,11 @@ export default function App() {
               />
             );
           case 'daybook':
-            return (
-              <ModulePlaceholder
-                tab="daybook"
-                phaseLabel="Phase 3"
-                recordCount={daybookCount}
-                unitLabel="journal entries"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <DaybookPage />;
           case 'sales':
-            return (
-              <ModulePlaceholder
-                tab="sales"
-                phaseLabel="Phase 3"
-                recordCount={salesCount}
-                unitLabel="invoices"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <SalesPage />;
           case 'orders':
-            return (
-              <ModulePlaceholder
-                tab="orders"
-                phaseLabel="Phase 3"
-                recordCount={ordersCount}
-                unitLabel="service orders"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <ServiceOrdersPage />;
           case 'inventory':
             return (
               <ModulePlaceholder
