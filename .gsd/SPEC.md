@@ -47,3 +47,4 @@ Build a polished, production-grade, client-ready **Operations & ERP Demo Web App
 - [ ] Completely rebuilt dual Light/Dark theme system with live accent-color switching and zero visual regressions or contrast failures across all 9 modules.
 - [ ] Smooth, purposeful animations (`framer-motion`) across route/tab switches, modals, drawers, command palette, KPI cards, and chart transitions, respecting `prefers-reduced-motion`.
 - [ ] Live `npm run build` succeeds cleanly with zero TypeScript errors, and browser verification captures clean screenshots of key views in both Light and Dark mode.
+- [ ] Hosted live on GitHub Pages (`https://itsabhis202.github.io/Ai-Solutions-Demo-App/`) from `ItsAbhiS202/Ai-Solutions-Demo-App`, with a rich showcase `README.md` containing Light/Dark screenshots and animated feature demo GIFs in `docs/media/`.

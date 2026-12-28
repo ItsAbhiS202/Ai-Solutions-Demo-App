@@ -37,8 +37,8 @@
 **Requirements**: REQ-10, REQ-11, REQ-12
 **Recommended Skills**: `ui-pattern`, `react-best-practices`, `ux-copy`, `anti-ai-slop`
 
-### Phase 5: Analytics Dashboard, Settings, Hygiene Audit & Final QA
+### Phase 5: Analytics Dashboard, Settings, Hygiene Audit, GitHub Pages & Showcase README
 **Status**: ⬜ Not Started
-**Objective**: Build **Analytics Dashboard** (animated KPI cards, Recharts revenue/cash-flow visualizations, monthly register with XLSX/CSV export, role-gated preview), **Settings & Power Tools** (white-label profile, currency/tax config, theme/accent switcher, Recycle Bin, JSON Backup/Restore, Reset Demo Data), run full brand/niche/API hygiene scan, verify build & TypeScript, and capture visual/functional verification screenshots across Light and Dark modes.
-**Requirements**: REQ-13, REQ-14, REQ-16
-**Recommended Skills**: `ui-a11y`, `ui-review`, `ui-visual-validator`, `playwright-skill`, `web-design-guidelines`, `clean-code`, `empirical-validation`
+**Objective**: Build **Analytics Dashboard** (animated KPI cards, Recharts revenue/cash-flow visualizations, monthly register with XLSX/CSV export, role-gated preview), **Settings & Power Tools** (white-label profile, currency/tax config, theme/accent switcher, Recycle Bin, JSON Backup/Restore, Reset Demo Data), run full brand/niche/API hygiene scan, verify build & TypeScript, capture Light/Dark screenshots and animated feature demo GIFs into `docs/media/`, write a rich showcase `README.md`, and verify live GitHub Pages deployment.
+**Requirements**: REQ-13, REQ-14, REQ-16, REQ-17, REQ-18
+**Recommended Skills**: `ui-a11y`, `ui-review`, `ui-visual-validator`, `playwright-skill`, `web-design-guidelines`, `clean-code`, `empirical-validation`, `github`

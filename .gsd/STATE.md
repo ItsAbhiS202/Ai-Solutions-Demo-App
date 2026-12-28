@@ -14,6 +14,7 @@
 - **Persistence**: 100% browser local (`IndexedDB` via `idb` + `localStorage`) with realistic niche-neutral seed data and 1-click Reset Demo Data.
 - **Theme System**: Completely rebuilt dual Light/Dark CSS token system with live accent switcher (Indigo / Teal / Emerald / Violet).
 - **Stack**: Vite + React 19 + TypeScript + Tailwind CSS v4 + Framer Motion + Zustand + Lucide React + Recharts + MiniSearch + `idb` + `xlsx`.
+- **GitHub & Hosting**: Repo `ItsAbhiS202/Ai-Solutions-Demo-App` (`origin/main`), auto-commit & push after verified edits, GitHub Pages via `.github/workflows/deploy.yml`, rich showcase `README.md` with screenshots & animated GIFs in `docs/media/`. `build.zip` is permanently gitignored.
 
 ## Next Step
 Run `/plan 1` to break down Phase 1 (Foundation, Design System & Local Persistence Engine) into executable tasks.
