@@ -3,10 +3,10 @@
 ## Format
 | ID | Requirement | Source | Status |
 |----|-------------|--------|--------|
-| REQ-01 | Scaffold clean Vite + React + TypeScript + Tailwind CSS v4 app in `demo-app/` (or root app structure) with zero backend/cloud SDKs installed. | SPEC Goal 3 | Pending |
-| REQ-02 | Build a completely new CSS token & dual Light/Dark theme system (Clean Slate & Electric Indigo default + live accent switcher: Indigo, Teal, Emerald, Violet) with smooth transitions and tabular numerals. | SPEC Goal 4 | Pending |
-| REQ-03 | Implement pure browser storage layer (`IndexedDB` via `idb` for entities/attachments/logs/recycle bin + `localStorage` for settings/theme/white-label profile) with versioned seeding and 1-click **Reset Demo Data**. | SPEC Goal 3 | Pending |
-| REQ-04 | Seed realistic, completely brand-free and niche-neutral demo data covering all 9 modules (products, categories, service orders, sales invoices, contacts, inquiries, daybook entries, activity logs). | SPEC Goals 1, 2 | Pending |
+| REQ-01 | Scaffold clean Vite + React + TypeScript + Tailwind CSS v4 app in `demo-app/` (or root app structure) with zero backend/cloud SDKs installed. | SPEC Goal 3 | Complete |
+| REQ-02 | Build a completely new CSS token & dual Light/Dark theme system (Clean Slate & Electric Indigo default + live accent switcher: Indigo, Teal, Emerald, Violet) with smooth transitions and tabular numerals. | SPEC Goal 4 | Complete |
+| REQ-03 | Implement pure browser storage layer (`IndexedDB` via `idb` for entities/attachments/logs/recycle bin + `localStorage` for settings/theme/white-label profile) with versioned seeding and 1-click **Reset Demo Data**. | SPEC Goal 3 | Complete |
+| REQ-04 | Seed realistic, completely brand-free and niche-neutral demo data covering all 9 modules (products, categories, service orders, sales invoices, contacts, inquiries, daybook entries, activity logs). | SPEC Goals 1, 2 | Complete |
 | REQ-05 | Implement responsive animated App Shell (collapsible sidebar, sleek topbar, mobile nav drawer, role switcher Admin/Manager/Staff, Demo Mode indicator, theme toggle, Accountant Mode toggle, Privacy Lock overlay). | SPEC Goals 4, 5 | Pending |
 | REQ-06 | Build **Gateway Home** with animated launcher cards, live today/period KPIs, quick actions, and recent activity timeline. | SPEC Goal 2 | Pending |
 | REQ-07 | Build **Daybook** daily operations journal with inflow/outflow summary, date-range calendar filter, search, and quick manual entry modal. | SPEC Goal 2 | Pending |
