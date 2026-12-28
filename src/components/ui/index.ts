@@ -23,3 +23,6 @@ export { AnimatedNumber } from './AnimatedNumber';
 export type { AnimatedNumberProps } from './AnimatedNumber';
 
 export { ToastContainer } from './ToastContainer';
+
+export { CopyableValue } from './CopyableValue';
+export type { CopyableValueProps } from './CopyableValue';
