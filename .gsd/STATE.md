@@ -4,9 +4,9 @@
 
 ## Current Position
 - **Project**: Generic Client-Ready Demo ERP (brand-free, niche-neutral, browser-cache-only)
-- **Phase**: Phase 4 Complete ✅ — Ready for Phase 5 (`/plan 5`)
-- **Status**: 7 of 9 modules live (Gateway, Daybook, Sales, Service Orders, Inventory, Accounts, Inquiries) + lazy XLSX/CSV export engine.
-- **Last Verified Action**: `tsc --noEmit` PASS, `vite build` PASS (34.31s, lazy `vendor-xlsx`), hygiene scan 0/65 violations.
+- **Phase**: Milestone v1.0 Complete ✅ (All 5 Phases, 9 of 9 Modules, 18 of 18 Requirements)
+- **Status**: Verified with `tsc --noEmit`, `vite build`, hygiene scan (0/66), Playwright E2E + visual screenshots + animated GIFs, showcase `README.md`, and GitHub Pages deployment.
+- **Last Verified Action**: Playwright E2E passed (0 console errors, 0 page errors, 0 desktop/mobile overflow, Quick-Add IndexedDB reload persistence confirmed), `docs/media/` populated with 13 PNGs + 3 animated GIFs.
 
 ## Decisions Locked
 - **Removed from `build.zip` scope**: All `"Shree"` branding/logos/stamps/QR/bank details, entire **PC Builder** module, all computer/hardware niche terms, hardcoded GST/HSN/INR/UPI, Firebase Auth/Firestore/Storage, Google Sheets Apps Script, external AI proxy APIs.

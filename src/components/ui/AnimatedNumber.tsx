@@ -11,7 +11,7 @@ export interface AnimatedNumberProps {
 export function AnimatedNumber({
   value,
   format = (v) => Math.round(v).toLocaleString(),
-  durationMs = 520,
+  durationMs = 340,
   className,
 }: AnimatedNumberProps) {
   const prefersReduced = useReducedMotion();

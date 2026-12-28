@@ -7,14 +7,13 @@ import { ServiceOrdersPage } from '@/components/modules/serviceOrders/ServiceOrd
 import { InventoryPage } from '@/components/modules/inventory/InventoryPage';
 import { AccountsPage } from '@/components/modules/accounts/AccountsPage';
 import { InquiriesPage } from '@/components/modules/inquiries/InquiriesPage';
-import { ModulePlaceholder } from '@/components/modules/shared/ModulePlaceholder';
+import { DashboardPage } from '@/components/modules/dashboard/DashboardPage';
+import { SettingsPage } from '@/components/modules/settings/SettingsPage';
 import { useErpStore } from '@/store';
 
 export default function App() {
   const hydrate = useErpStore((s) => s.hydrate);
   const activeTab = useErpStore((s) => s.activeTab);
-  const logsCount = useErpStore((s) => s.activityLogs.length);
-  const binCount = useErpStore((s) => s.recycleBin.length);
 
   useEffect(() => {
     void hydrate();
@@ -44,25 +43,9 @@ export default function App() {
           case 'inquiries':
             return <InquiriesPage />;
           case 'dashboard':
-            return (
-              <ModulePlaceholder
-                tab="dashboard"
-                phaseLabel="Phase 5"
-                recordCount={logsCount}
-                unitLabel="tracked events"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <DashboardPage />;
           case 'settings':
-            return (
-              <ModulePlaceholder
-                tab="settings"
-                phaseLabel="Phase 5"
-                recordCount={binCount}
-                unitLabel="items in Recycle Bin"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <SettingsPage />;
           default:
             return (
               <GatewayHome
