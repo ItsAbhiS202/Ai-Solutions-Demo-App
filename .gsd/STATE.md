@@ -4,9 +4,9 @@
 
 ## Current Position
 - **Project**: Generic Client-Ready Demo ERP (brand-free, niche-neutral, browser-cache-only)
-- **Phase**: Phase 3 Complete ✅ — Ready for Phase 4 (`/plan 4`)
-- **Status**: Daybook, Sales & Invoices (printable white-label Invoice/Receipt), and Service Orders (Kanban/List, IndexedDB photo attachments, printable Slip) built and verified.
-- **Last Verified Action**: `tsc --noEmit` PASS, `vite build` PASS (25.89s), hygiene scan 0/55 violations.
+- **Phase**: Phase 4 Complete ✅ — Ready for Phase 5 (`/plan 5`)
+- **Status**: 7 of 9 modules live (Gateway, Daybook, Sales, Service Orders, Inventory, Accounts, Inquiries) + lazy XLSX/CSV export engine.
+- **Last Verified Action**: `tsc --noEmit` PASS, `vite build` PASS (34.31s, lazy `vendor-xlsx`), hygiene scan 0/65 violations.
 
 ## Decisions Locked
 - **Removed from `build.zip` scope**: All `"Shree"` branding/logos/stamps/QR/bank details, entire **PC Builder** module, all computer/hardware niche terms, hardcoded GST/HSN/INR/UPI, Firebase Auth/Firestore/Storage, Google Sheets Apps Script, external AI proxy APIs.

@@ -12,9 +12,9 @@
 | REQ-07 | Build **Daybook** daily operations journal with inflow/outflow summary, date-range calendar filter, search, and quick manual entry modal. | SPEC Goal 2 | Complete |
 | REQ-08 | Build **Sales & Invoices** with create/edit/view/delete (soft delete to Recycle Bin), line items, configurable tax/discount math, payment status updates, and clean printable invoice/receipt preview (no hardcoded brand/bank/QR). | SPEC Goals 1, 2 | Complete |
 | REQ-09 | Build **Service Orders** generic work-order pipeline (`Received → In Progress → Awaiting Approval → Ready → Completed`), priority/assignee/notes, parts & labor costing, local IndexedDB photo attachment, and printable order slip. | SPEC Goal 2 | Complete |
-| REQ-10 | Build **Inventory** catalog with SKU/stock/reorder alerts, Category Manager modal, Restock flow, filter/sort/search, and XLSX/CSV export. | SPEC Goal 2 | Pending |
-| REQ-11 | Build **Accounts & Contacts** unified customer/vendor directory with running balance ledger, payment settlement recording, and history drawer. | SPEC Goal 2 | Pending |
-| REQ-12 | Build **Leads & Inquiries** pipeline with follow-up dates, status transitions, notes, and 1-click convert to Service Order or Sales Invoice. | SPEC Goal 2 | Pending |
+| REQ-10 | Build **Inventory** catalog with SKU/stock/reorder alerts, Category Manager modal, Restock flow, filter/sort/search, and XLSX/CSV export. | SPEC Goal 2 | Complete |
+| REQ-11 | Build **Accounts & Contacts** unified customer/vendor directory with running balance ledger, payment settlement recording, and history drawer. | SPEC Goal 2 | Complete |
+| REQ-12 | Build **Leads & Inquiries** pipeline with follow-up dates, status transitions, notes, and 1-click convert to Service Order or Sales Invoice. | SPEC Goal 2 | Complete |
 | REQ-13 | Build **Analytics Dashboard** with animated KPI cards, Recharts revenue/cash-flow/status charts, monthly summary register with XLSX/CSV export, and role-gated Admin demo toggle. | SPEC Goals 2, 4 | Pending |
 | REQ-14 | Build **Settings & Power Tools**: editable business profile (white-label name, address, tax ID, prefixes), currency & tax configurator, theme/accent switcher, Recycle Bin restore/purge, JSON backup/restore, Keyboard Shortcuts modal, and Reset Demo Data. | SPEC Goals 1, 5 | Pending |
 | REQ-15 | Build Global Command Search (`Ctrl+K` via MiniSearch) and offline local **Smart Quick-Add Bar** (deterministic text parser — zero external AI API calls). | SPEC Goals 3, 5 | Complete |

@@ -35,7 +35,7 @@
 - [x] **Phase 1**: Foundation, Design System & Local Persistence Engine
 - [x] **Phase 2**: Animated App Shell, Gateway Home & Power Utilities
 - [x] **Phase 3**: Core Operations (Daybook, Sales & Invoices, Service Orders)
-- [ ] **Phase 4**: Catalog & Relationships (Inventory, Accounts, Inquiries)
+- [x] **Phase 4**: Catalog & Relationships (Inventory, Accounts, Inquiries)
 - [ ] **Phase 5**: Analytics Dashboard, Settings, Showcase GIFs/Screenshots, README & Live Pages
 
 ---

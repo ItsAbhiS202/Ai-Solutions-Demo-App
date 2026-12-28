@@ -4,15 +4,15 @@ import { GatewayHome } from '@/components/modules/gateway/GatewayHome';
 import { DaybookPage } from '@/components/modules/daybook/DaybookPage';
 import { SalesPage } from '@/components/modules/sales/SalesPage';
 import { ServiceOrdersPage } from '@/components/modules/serviceOrders/ServiceOrdersPage';
+import { InventoryPage } from '@/components/modules/inventory/InventoryPage';
+import { AccountsPage } from '@/components/modules/accounts/AccountsPage';
+import { InquiriesPage } from '@/components/modules/inquiries/InquiriesPage';
 import { ModulePlaceholder } from '@/components/modules/shared/ModulePlaceholder';
 import { useErpStore } from '@/store';
 
 export default function App() {
   const hydrate = useErpStore((s) => s.hydrate);
   const activeTab = useErpStore((s) => s.activeTab);
-  const productsCount = useErpStore((s) => s.products.length);
-  const accountsCount = useErpStore((s) => s.accounts.length);
-  const inquiriesCount = useErpStore((s) => s.inquiries.length);
   const logsCount = useErpStore((s) => s.activityLogs.length);
   const binCount = useErpStore((s) => s.recycleBin.length);
 
@@ -38,35 +38,11 @@ export default function App() {
           case 'orders':
             return <ServiceOrdersPage />;
           case 'inventory':
-            return (
-              <ModulePlaceholder
-                tab="inventory"
-                phaseLabel="Phase 4"
-                recordCount={productsCount}
-                unitLabel="catalog SKUs"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <InventoryPage />;
           case 'accounts':
-            return (
-              <ModulePlaceholder
-                tab="accounts"
-                phaseLabel="Phase 4"
-                recordCount={accountsCount}
-                unitLabel="accounts"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <AccountsPage />;
           case 'inquiries':
-            return (
-              <ModulePlaceholder
-                tab="inquiries"
-                phaseLabel="Phase 4"
-                recordCount={inquiriesCount}
-                unitLabel="leads"
-                onOpenQuickAdd={openQuickAdd}
-              />
-            );
+            return <InquiriesPage />;
           case 'dashboard':
             return (
               <ModulePlaceholder
